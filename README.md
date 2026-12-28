@@ -20,7 +20,7 @@ It is a learning project, not a lending tool.
 1. Open `mortgage-underwriting-agents.ipynb` in Google Colab.
 2. Add your own key and base URL to Colab Secrets as `OPENAI_API_KEY` and `OPENAI_API_BASE`.
 3. In your Google Drive, create `Colab Notebooks/GL Project3/` and put `underwriting_policies.pdf` and `mortgage_test_cases.json` in it.
-4. Run the cells from the top. Three test cases pause for a person to approve or change the decision.
+4. Run the cells from the top. After each of the three test cases, a form lets a person record their own decision.
 
 ## Files
 

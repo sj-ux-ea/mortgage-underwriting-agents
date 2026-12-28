@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Keys and local data
+config.json
+*access*.txt
+chroma*/
